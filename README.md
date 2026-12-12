@@ -42,17 +42,142 @@ I run **TTECHNOLOGIES** and build open-source software for working with Artifici
 
 ## Selected open-source work
 
-| Project | Engineering focus |
+<div align="center">
 
-| :--- | :--- |
-| [ANTICODEX](https://github.com/ThaddeusHackz/ANTICODEX) | The Universal AI workspace - chat, code agents, MCP connectors, Cloudflare Flux image generator, Minimax-Hailuo video generator and computer-use on 28 provider endpoints. BYOK, local-first, Apache-2.0. (ALL FREE). |
-| [WORLDGPZ](https://github.com/ThaddeusHackz/worldgpz) | Map-first monitoring dashboard for public geospatial feeds, news, markets, and space weather. |
-| [GAFFER](https://github.com/ThaddeusHackz/GAFFER-THE-FOOTBALL-AI) | Artificial Intelligence Football analytics with interactive 3D pitch telemetry and deterministic xG, xT, and PPDA calculations. |
+<pre style="font-size:14px; line-height:1.25em; font-weight:bold;">
+████████╗██╗  ██╗ █████╗ ██████╗ ██████╗ ██████╗ ███████╗██╗  ██╗
+╚══██╔══╝██║  ██║██╔══██╗██╔══██╗██╔══██╗██╔══██╗██╔════╝██║  ██║
+   ██║   ███████║███████║██████╔╝██████╔╝██████╔╝█████╗  ███████║
+   ██║   ██╔══██║██╔══██║██╔══██╗██╔══██╗██╔══██╗██╔══╝  ██╔══██║
+   ██║   ██║  ██║██║  ██║██║  ██║██║  ██║██║  ██║███████╗██║  ██║
+   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
+</pre>
 
-## Affiliations
+<h1>THADDEUS HACKZ — ENGINEERING INDEX</h1>
 
-**TTECHNOLOGIES** · Owner  
-**PrimeReach Marketing Co.** · Partner  
-**Aero Quant Labs** · Co-Owner
+</div>
 
-For bugs, feature ideas, or contributions, open an issue in the relevant repository. [Browse all repositories →](https://github.com/ThaddeusHackz?tab=repositories)
+<hr>
+
+<h2>🚀 ENGINEERING PROJECTS</h2>
+
+<table>
+<thead>
+<tr>
+<th style="text-align:left;">Project</th>
+<th style="text-align:left;">Engineering Focus</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td><a href="https://github.com/ThaddeusHackz/ANTICODEX"><strong>ANTICODEX</strong></a></td>
+<td>
+The Universal AI workspace — chat, autonomous code agents, MCP connectors, Cloudflare Flux image generator, Minimax‑Hailuo video generator, and computer‑use across 28 provider endpoints. BYOK, local‑first, Apache‑2.0. FREE.
+</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/ThaddeusHackz/worldgpz"><strong>WORLDGPZ</strong></a></td>
+<td>
+Map‑first monitoring dashboard for global geospatial feeds, live news, market telemetry, and space‑weather observability.
+</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/ThaddeusHackz/GAFFER-THE-FOOTBALL-AI"><strong>GAFFER</strong></a></td>
+<td>
+Football AI analytics with interactive 3D pitch telemetry, deterministic xG/xT/PPDA engines, and tactical intelligence modeling.
+</td>
+</tr>
+
+</tbody>
+</table>
+
+<hr>
+
+<h2>🏛️ Affiliations</h2>
+
+<ul>
+<li><strong>TTECHNOLOGIES</strong> — Owner</li>
+<li><strong>PrimeReach Marketing Co.</strong> — Partner</li>
+<li><strong>Aero Quant Labs</strong> — Co‑Owner</li>
+</ul>
+
+<hr>
+
+<h2>🛠️ Contributions & Issues</h2>
+
+<p>
+For bugs, feature ideas, or contributions, open an issue in the relevant repository.
+</p>
+
+<p>
+<a href="https://github.com/ThaddeusHackz?tab=repositories"><strong>Browse all repositories →</strong></a>
+</p>
+
+<hr>
+
+<div align="center">
+<h2>⚡ INSANE README MODE ACTIVATED ⚡</h2>
+</div>
+
+<table>
+<thead>
+<tr>
+<th>🔮 Project</th>
+<th>⚙️ Engineering Focus</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td><a href="https://github.com/ThaddeusHackz/ANTICODEX"><strong>ANTICODEX</strong></a></td>
+<td>
+🧠 Universal AI Workspace • Autonomous Agents • MCP Connectors • Flux Image Gen • Hailuo Video Gen • Computer‑Use Ops • 28 Provider Endpoints • BYOK • Local‑First • Apache‑2.0
+</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/ThaddeusHackz/worldgpz"><strong>WORLDGPZ</strong></a></td>
+<td>
+🌍 Global Geospatial Intelligence • Live Feeds • Market Telemetry • Space‑Weather Monitoring
+</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/ThaddeusHackz/GAFFER-THE-FOOTBALL-AI"><strong>GAFFER</strong></a></td>
+<td>
+⚽ Football AI • 3D Pitch Telemetry • Deterministic xG/xT/PPDA • Tactical Intelligence Engine
+</td>
+</tr>
+
+</tbody>
+</table>
+
+<hr>
+
+<h2>🏛️ Affiliations (HTML Mode)</h2>
+
+<ul>
+<li><strong>TTECHNOLOGIES</strong> — Owner</li>
+<li><strong>PrimeReach Marketing Co.</strong> — Partner</li>
+<li><strong>Aero Quant Labs</strong> — Co‑Owner</li>
+</ul>
+
+<hr>
+
+<h2>🛠️ Contributions</h2>
+
+<p>💡 Have an idea?<br>
+🐞 Found a bug?<br>
+📦 Want to contribute?<br><br>
+Open an issue in the relevant repository.</p>
+
+<p>
+🔗 <a href="https://github.com/ThaddeusHackz?tab=repositories"><strong>Browse all repositories</strong></a>
+</p>
+
+<hr>
