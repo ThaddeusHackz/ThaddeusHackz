@@ -53,7 +53,7 @@ I run **TTECHNOLOGIES** and build open-source software for working with Artifici
    ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
 </pre>
 
-<h1>THADDEUS HACKZ — ENGINEERING INDEX</h1>
+<h1>THADDEUS HACKZ - ENGINEERING INDEX</h1>
 
 </div>
 
@@ -100,11 +100,11 @@ Football AI analytics with interactive 3D pitch telemetry, deterministic xG/xT/P
 <h2>🏛️ Affiliations</h2>
 
 <ul>
-<li><strong>TTECHNOLOGIES</strong> — Owner</li>
-<li><strong>PrimeReach Marketing Co.</strong> — Partner</li>
-<li><strong>Aero Quant Labs</strong> — Co‑Owner</li>
-<li><strong>UNIVERSITY OF LEEDS, UK |DR.COSTAS LOUIZOU</strong> — Partnership</li>
-<li><strong>UNIVERSITY OF GHANA |DR.Prince Boakye-Sekyerehene</strong> — Partnership</li>
+<li><strong>TTECHNOLOGIES</strong> - Owner</li>
+<li><strong>PrimeReach Marketing Co.</strong> - Partner</li>
+<li><strong>Aero Quant Labs</strong> - Co‑Owner</li>
+<li><strong>UNIVERSITY OF LEEDS, UK |DR.COSTAS LOUIZOU</strong> - Partnership</li>
+<li><strong>UNIVERSITY OF GHANA |DR.Prince Boakye-Sekyerehene</strong> - Partnership</li>
 </ul>
 
 <hr>
@@ -164,9 +164,9 @@ For bugs, feature ideas, or contributions, open an issue in the relevant reposit
 <h2>🏛️ Affiliations </h2>
 
 <ul>
-<li><strong>TTECHNOLOGIES</strong> — Owner</li>
-<li><strong>PrimeReach Marketing Co.</strong> — Partner</li>
-<li><strong>Aero Quant Labs</strong> — Co‑Owner</li>
+<li><strong>TTECHNOLOGIES</strong> - Owner</li>
+<li><strong>PrimeReach Marketing Co.</strong> - Partner</li>
+<li><strong>Aero Quant Labs</strong> - Co‑Owner</li>
 </ul>
 
 <hr>
