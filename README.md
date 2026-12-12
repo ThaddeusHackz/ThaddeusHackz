@@ -103,6 +103,8 @@ Football AI analytics with interactive 3D pitch telemetry, deterministic xG/xT/P
 <li><strong>TTECHNOLOGIES</strong> — Owner</li>
 <li><strong>PrimeReach Marketing Co.</strong> — Partner</li>
 <li><strong>Aero Quant Labs</strong> — Co‑Owner</li>
+<li><strong>UNIVERSITY OF LEEDS, UK |DR.COSTAS LOUIZOU</strong> — Partnership</li>
+<li><strong>UNIVERSITY OF GHANA |DR.Prince Boakye-Sekyerehene</strong> — Partnership</li>
 </ul>
 
 <hr>
@@ -120,7 +122,7 @@ For bugs, feature ideas, or contributions, open an issue in the relevant reposit
 <hr>
 
 <div align="center">
-<h2>⚡ INSANE README MODE ACTIVATED ⚡</h2>
+<h2>⚡ CHECKOUT THE PROJECTS BELOW ⚡</h2>
 </div>
 
 <table>
