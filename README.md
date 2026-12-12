@@ -161,7 +161,7 @@ For bugs, feature ideas, or contributions, open an issue in the relevant reposit
 
 <hr>
 
-<h2>🏛️ Affiliations (HTML Mode)</h2>
+<h2>🏛️ Affiliations </h2>
 
 <ul>
 <li><strong>TTECHNOLOGIES</strong> — Owner</li>
