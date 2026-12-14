@@ -1,4 +1,4 @@
-![TTECHNOLOGIES — Open-source engineering](assets/banner.svg)
+![TTECHNOLOGIES — Open-source engineering](assets/ttechnologies-lockup-animated.svg)
 
 # Thaddeus Tagoe
 
