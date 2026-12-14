@@ -132,6 +132,7 @@ For bugs, feature ideas, or contributions, open an issue in the relevant reposit
 <th>⚙️ Engineering Focus</th>
 </tr>
 </thead>
+
 <tbody>
 
 <tr>
