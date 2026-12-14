@@ -1,4 +1,4 @@
-![TTECHNOLOGIES — Open-source engineering](assets/banner.svg)
+![TTECHNOLOGIES — Open-source engineering](assets/ttechnologies-lockup-animated.svg)
 
 # Thaddeus Tagoe
 
@@ -132,7 +132,6 @@ For bugs, feature ideas, or contributions, open an issue in the relevant reposit
 <th>⚙️ Engineering Focus</th>
 </tr>
 </thead>
-
 <tbody>
 
 <tr>
