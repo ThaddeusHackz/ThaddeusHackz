@@ -4,7 +4,7 @@
 
 I run [TTECHNOLOGIES](https://ttechnologyorg.wordpress.com/). I plan, build and engineer tools that turn data and code into things you can see and interact with: an evolving artificial intelligence workspace, agricultural artificial intelligence workspace, reverse engineered websites,  an ai automated  football pitch, an ai automated  map of live events, or an ai automated  video timeline.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-245DC1?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-16425B?style=flat-square&logo=python) ![React](https://img.shields.io/badge/React-102438?style=flat-square&logo=react) ![Three.js](https://img.shields.io/badge/Three.js-7138B7?style=flat-square&logo=threedotjs) ![C](https://img.shields.io/badge/C-007C73?style=flat-square&logo=c)[https://img.shields.io/badge/JavaScript-D4AF37?style=flat-square&logo=javascript&logoColor=white]
+![TypeScript](https://img.shields.io/badge/TypeScript-245DC1?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-16425B?style=flat-square&logo=python) ![React](https://img.shields.io/badge/React-102438?style=flat-square&logo=react) ![Three.js](https://img.shields.io/badge/Three.js-7138B7?style=flat-square&logo=threedotjs) ![C](https://img.shields.io/badge/C-007C73?style=flat-square&logo=c)
 <p align="left">
   <img src="https://img.shields.io/badge/JavaScript-D4AF37?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
