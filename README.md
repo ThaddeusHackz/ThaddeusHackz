@@ -16,7 +16,7 @@ I build software you can explore: a football pitch that explains a pass, a timel
 
 | Open | Try this | Source |
 |---|---|---|
-| [GAFFER](https://gaffer-web-dusky.vercel.app) | Compare a defense-splitting pass with a low-probability shot on a 3D pitch. | [Football analytics](https://github.com/ThaddeusHackz/GAFFER-THE-FOOTBALL-AI) |
+| [TACTICA](https://tactica-football-os.vercel.app/) | Compare a defense-splitting pass with a low-probability shot on a 3D pitch. | [Football analytics](https://github.com/ThaddeusHackz/TACTICA) |
 | [ZonderTech Racing](https://zondertech-racing.vercel.app) | Take the same corner twice, with and without the handbrake. | [Three.js and vehicle handling](https://github.com/ThaddeusHackz/ZONDERTECHRACING-GAME) |
 | [AgriAI](https://agriai-uskl.onrender.com) | Ask a farming question in two languages and compare the regional advice. | [Multilingual AI](https://github.com/ThaddeusHackz/agriai-v2) |
 
